@@ -1,0 +1,32 @@
+[
+  {
+    "id": "d1b5e9f9-3b6e-4bb3-8ee6-c81dd9a41afd",
+    "name": "Ruphin Gassi",
+    "email": "ruphin@example.com",
+    "validated": true
+  },
+  {
+    "id": "a4bf91ef-01d2-4ed5-9f4a-18a3743a2f6c",
+    "name": "Arnold",
+    "email": "arnold@yahoo.fr",
+    "validated": false
+  },
+  {
+    "id": "58b362ea-4e98-4a76-af9d-6f538f657429",
+    "name": "YYY",
+    "email": "test@yy.com",
+    "validated": true
+  },
+  {
+    "id": "8392630e-7e07-4ebf-954c-44ada82bfbfb",
+    "name": "RUPHIN NGUEFACK GASSI",
+    "email": "gass@gg.com",
+    "validated": true
+  },
+  {
+    "id": "c65e16f5-06f7-4d48-8641-a04bc7435c1b",
+    "name": "ttt",
+    "email": "yyy@hhh.com", 
+    "validated": false
+  }
+]
